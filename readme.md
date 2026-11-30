@@ -113,6 +113,7 @@
 
 ### Custom Profiles - Extend your Discord profile with these services
 - [discord.bio](https://discord.bio)
+- [Offline GIF Editor](https://offlinegifeditor.com/discord-pfp-maker) - Free 100% browser-local circular animated Discord PFP & 320x320 APNG sticker maker with zero uploads or watermarks.
 
 ### Custom Invites - Create a custom invite for your Discord server and view join stats, etc.
 - [discord.me](https://discord.me)
