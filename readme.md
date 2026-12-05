@@ -135,7 +135,7 @@
 - [serverlist.space](https://serverlist.space)
 - [top.gg](https://top.gg/servers)
 - [Disforge Servers](https://disforge.com/servers) 
-- [DiscordPlace](https://discordplace.com/?utm_source=awesome-discord&utm_campaign=amont) - Server and bot directory with voting, bumping and bot pages that show the permissions each invite link asks for.
+- [DiscordPlace](https://discordplace.com/?utm_source=github&utm_medium=list&utm_campaign=awesome-discord) - Server and bot directory with voting, bumping and bot pages that show the permissions each invite link asks for.
 
 ### Bot Lists:
 - **View all bot lists: [botblock.org/lists](https://botblock.org/lists)**
