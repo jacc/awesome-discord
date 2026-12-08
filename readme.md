@@ -168,6 +168,7 @@
 - [Discord Emoji Downloader](https://thatiemsz.github.io/Discord-Emoji-Downloader/)
 - [Blob Emoji](https://blobs.gg)
 - [DiscordEmoji.com](https://discordemoji.com)
+- [MakerGIF Discord Emoji Maker](https://makergif.com/gif-maker-for-discord) - Browser-local tool to compress animated GIF emojis under 256 KB and animate static PNG avatars with dark and light chat preview.
 
 ### Guides and Tutorials
 - [An Idiot's Guide](https://anidiots.guide)
