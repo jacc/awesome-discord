@@ -168,6 +168,7 @@
 - [Discord Emoji Downloader](https://thatiemsz.github.io/Discord-Emoji-Downloader/)
 - [Blob Emoji](https://blobs.gg)
 - [DiscordEmoji.com](https://discordemoji.com)
+- [GIFKit Cannot Resize GIF Checker](https://gifkit.app/discord/cannot-resize-gif/) - Checks GIFs against Discord emoji and sticker upload limits and compresses or resizes them in the browser.
 
 ### Guides and Tutorials
 - [An Idiot's Guide](https://anidiots.guide)
