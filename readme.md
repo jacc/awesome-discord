@@ -135,6 +135,7 @@
 - [serverlist.space](https://serverlist.space)
 - [top.gg](https://top.gg/servers)
 - [Disforge Servers](https://disforge.com/servers) 
+- [GroupFinds](https://groupfinds.com) - Searchable Discord server directory; GroupFinds checks each listed invite itself.
 
 ### Bot Lists:
 - **View all bot lists: [botblock.org/lists](https://botblock.org/lists)**
