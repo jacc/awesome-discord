@@ -168,6 +168,7 @@
 - [Discord Emoji Downloader](https://thatiemsz.github.io/Discord-Emoji-Downloader/)
 - [Blob Emoji](https://blobs.gg)
 - [DiscordEmoji.com](https://discordemoji.com)
+- [emote.tools](https://emote.tools)
 
 ### Guides and Tutorials
 - [An Idiot's Guide](https://anidiots.guide)
