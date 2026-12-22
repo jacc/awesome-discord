@@ -134,7 +134,8 @@
 - [Find a Discord](https://findadiscord.com) - Discord servers list from owners of /r/discordservers and creators of Top Bots List
 - [serverlist.space](https://serverlist.space)
 - [top.gg](https://top.gg/servers)
-- [Disforge Servers](https://disforge.com/servers) 
+- [Disforge Servers](https://disforge.com/servers)
+- [Discoverse](https://discoverse.net/discord) - Discord server list ranked by live chat and voice activity.
 
 ### Bot Lists:
 - **View all bot lists: [botblock.org/lists](https://botblock.org/lists)**
