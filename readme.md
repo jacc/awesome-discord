@@ -168,6 +168,7 @@
 - [Discord Emoji Downloader](https://thatiemsz.github.io/Discord-Emoji-Downloader/)
 - [Blob Emoji](https://blobs.gg)
 - [DiscordEmoji.com](https://discordemoji.com)
+- [EmoteMaker](https://emotemaker.app/discord-emoji-resizer/) - Free browser-side Discord emoji (128x128 <=256 KB), APNG sticker (320x320 <=512 KB), GIF compressor, and banner resizer with zero server uploads.
 
 ### Guides and Tutorials
 - [An Idiot's Guide](https://anidiots.guide)
