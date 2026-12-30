@@ -70,6 +70,7 @@
 - [durl](https://github.com/lukepighetti/durl) - An authenticated curl-like command-line client for the Discord API
 - [Permissions Calculator](https://discordapi.com/permissions.html) - Create invite links for bots with specific permissions
 - [tscord](https://github.com/barthofu/tscord) - Create full-fletched discord.js bots from this comprehensive and documented template.
+- [Group Chat Wrapped](https://zexley.com/wrapped/) - Year-in-review recap of your own Discord messages from Discord's official data package, made in your browser with no upload; 4 slides free, then a one-time paid unlock.
 
 ## 💬 Modifications
 **[Back To Top](#-contents)**
